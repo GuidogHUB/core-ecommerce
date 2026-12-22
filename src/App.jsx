@@ -6,9 +6,9 @@ function App() {
   return (
     <div>
       <Header/>
-      <h1 className='tituloPrincipal'>MI E-COMMERCE</h1>
+      <h1 className='tituloPrincipal'>CORE .</h1>
     </div>
-  )
-}
+  );
+};
 
 export default App
