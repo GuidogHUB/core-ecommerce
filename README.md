@@ -13,7 +13,7 @@ Este proyecto es un e-commerce de hardware y PC´s armadas desarrollado con Reac
 
 1. Clonar este repositorio de GitHub:
 
-git clone https://github.com/GuidogHUB/coder-react-94845.git
+git clone https://github.com/GuidogHUB/core-ecommerce
 
 2. Ingresar a la carpeta del proyecto: 
 
