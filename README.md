@@ -17,7 +17,7 @@ git clone https://github.com/GuidogHUB/coder-react-94845.git
 
 2. Ingresar a la carpeta del proyecto: 
 
-cd ecommerce-coder
+cd coder-react-94845
 
 3. Instalar las dependencias
 
